@@ -1,0 +1,3 @@
+# Authorized sellers for the Text to Speech app (IAB app-ads.txt).
+# Replace pub-XXXXXXXXXXXXXXXX with the AdMob publisher ID once the AdMob account exists.
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
